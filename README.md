@@ -15,3 +15,5 @@ cmake --build "benchmark/build" --config Release --target install
 If you use macOS
 ``` bash
 brew install google-benchmark
+```
+we use maxHeight = 32. because the probability of (1/2)^32 is very low
