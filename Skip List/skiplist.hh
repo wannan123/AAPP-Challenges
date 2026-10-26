@@ -313,7 +313,7 @@ inline std::pair<SkipList, SkipList> SkipList::split(KeyType x) {
 }
 
 // ============================================================================
-// Section 6: Rebuilding Baselines (Traverse, insert fresh, free old nodes)
+// Rebuilding Baselines (Traverse, insert fresh, free old nodes)
 // ============================================================================
 
 inline std::pair<SkipList, SkipList> SkipList::split_rebuilding(KeyType x) {
@@ -330,7 +330,7 @@ inline std::pair<SkipList, SkipList> SkipList::split_rebuilding(KeyType x) {
             R.insert(curr->key);
         }
         curr = curr->forward[0];
-    }
+    } // might be O(nlogn), insert O(logn) + Iteration O(n)
 
     // Release consumed data nodes from S
     curr = head->forward[0];
