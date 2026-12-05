@@ -813,22 +813,53 @@ fl eval_interacting_pairs(const precalculate_byatom& p, fl v, const interacting_
 // }
 
 // optimized by Chengen
+// optimized by Chengen (Plan 2 + Plan 1: Loop Splitting & SIMD Pre-filtering)
 fl eval_interacting_pairs_deriv(const precalculate_byatom& p, fl v, const interacting_pairs& pairs, const vecv& coords, vecv& forces, const bool with_max_cutoff) {
     fl e = 0;
-    fl cutoff_sqr = p.cutoff_sqr();
+    fl cutoff_sqr = with_max_cutoff ? p.max_cutoff_sqr() : p.cutoff_sqr();
 
-    if (with_max_cutoff) {
-        cutoff_sqr = p.max_cutoff_sqr();
-    }
+    if (pairs.empty()) return e;
 
-    if (!pairs.empty() && pairs[0].precalc_index != static_cast<sz>(-1)) {
-        VINA_FOR_IN(i, pairs) {
-            const interacting_pair& ip = pairs[i];
-            vec r = coords[ip.b] - coords[ip.a]; // a -> b
-            fl r2 = sqr(r);
-            if (r2 < cutoff_sqr) {
-                pr tmp = p.eval_deriv_by_index(ip.precalc_index, r2);
-                vec force; force = tmp.second * r;
+    if (pairs[0].precalc_index != static_cast<sz>(-1)) {
+        constexpr sz BLOCK = 64;
+        alignas(64) fl dx[BLOCK];
+        alignas(64) fl dy[BLOCK];
+        alignas(64) fl dz[BLOCK];
+        alignas(64) fl r2[BLOCK];
+        alignas(64) int active[BLOCK];
+
+        const sz n_pairs = pairs.size();
+        for (sz base = 0; base < n_pairs; base += BLOCK) {
+            const sz n = (base + BLOCK <= n_pairs) ? BLOCK : (n_pairs - base);
+
+            for (sz k = 0; k < n; ++k) {
+                const interacting_pair& ip = pairs[base + k];
+                const vec& ca = coords[ip.a];
+                const vec& cb = coords[ip.b];
+                dx[k] = cb[0] - ca[0];
+                dy[k] = cb[1] - ca[1];
+                dz[k] = cb[2] - ca[2];
+            }
+			// SIMD Ban the FMA
+            {
+                #pragma clang fp contract(off)
+                for (sz k = 0; k < n; ++k) {
+                    r2[k] = dx[k] * dx[k] + dy[k] * dy[k] + dz[k] * dz[k];
+                }
+            }
+
+            int cnt = 0;  
+            for (sz k = 0; k < n; ++k) {
+                active[cnt] = static_cast<int>(k);
+                cnt += (r2[k] < cutoff_sqr) ? 1 : 0;
+            }
+
+            for (int m = 0; m < cnt; ++m) {
+                const int k = active[m];
+                const interacting_pair& ip = pairs[base + k];
+                pr tmp = p.eval_deriv_by_index(ip.precalc_index, r2[k]);
+                vec r(dx[k], dy[k], dz[k]);
+                vec force = tmp.second * r;
                 curl(tmp.first, force, v);
                 e += tmp.first;
 

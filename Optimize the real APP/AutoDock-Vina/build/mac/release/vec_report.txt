@@ -1,0 +1,1048 @@
+/usr/bin/clang++ -pthread -ansi -Wno-long-long -O3 -g -DNDEBUG -std=c++14 -fvisibility=hidden -Rpass=loop-vectorize -Rpass-missed=loop-vectorize -DVERSION=\"abfe837-mod\" -I /opt/homebrew/include  -o model.o -c ../../../src/lib/model.cpp 
+../../../src/lib/model.cpp:53:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   53 |                 VINA_FOR_IN(i, t.children) {
+      |                 ^
+../../../src/lib/model.cpp:33:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   33 |         VINA_FOR_IN(i, t.children) {
+      |         ^
+../../../src/lib/model.cpp:163:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  163 |                 VINA_FOR(i, a_sz)
+      |                 ^
+../../../src/lib/model.cpp:167:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  167 |                 VINA_RANGE(i, a_sz, a.size())
+      |                 ^
+../../../src/lib/model.cpp:163:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  163 |                 VINA_FOR(i, a_sz)
+      |                 ^
+../../../src/lib/model.cpp:167:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  167 |                 VINA_RANGE(i, a_sz, a.size())
+      |                 ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  658 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:163:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+  163 |                 VINA_FOR(i, a_sz)
+      |                 ^
+../../../src/lib/model.cpp:163:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:167:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+  167 |                 VINA_RANGE(i, a_sz, a.size())
+      |                 ^
+../../../src/lib/model.cpp:167:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:255:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  255 |         VINA_FOR_IN(i, t.children)
+      |         ^
+../../../src/lib/tree.h:255:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  150 |                 VINA_FOR_IN(i, a.bonds) {
+      |                 ^
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+../../../src/lib/model.cpp:488:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  488 |         VINA_FOR_IN(index, neighbors_of_i) {
+      |         ^
+../../../src/lib/model.cpp:495:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  495 |         VINA_FOR_IN(index, neighbors_of_j) {
+      |         ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  658 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:295:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  295 |         VINA_FOR_IN(relevant_atoms_i, relevant_atoms) {
+      |         ^
+../../../src/lib/model.cpp:336:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  336 |         VINA_FOR(i, n) {
+      |         ^
+../../../src/lib/model.cpp:372:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  372 |                 VINA_FOR_IN(relevant_atoms_i, relevant_atoms) {
+      |                 ^
+../../../src/lib/model.cpp:357:4: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  357 |                         VINA_FOR_IN(bead_elements_i, bead_elements) {
+      |                         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:315:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  315 |                 VINA_FOR_IN(i, data) {
+      |                 ^
+../../../src/lib/model.cpp:392:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  392 |         VINA_FOR_IN(i, a.bonds) {
+      |         ^
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  401 |         VINA_FOR_IN(i, a.bonds) {
+      |         ^
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:392:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  392 |         VINA_FOR_IN(i, a.bonds) {
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:584:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/array:600:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm:1856:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:75:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   75 |     while (static_cast<size_t>(__last - __first) >= __unroll_count * __vec_size) [[__unlikely__]] {
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:92:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   92 |     while (static_cast<size_t>(__last - __first) >= __vec_size) {
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:51:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   51 |   for (; __first != __last; ++__first)
+      |   ^
+../../../src/lib/model.cpp:459:4: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  459 |                         VINA_FOR_IN(i, atoms[a].bonds) {
+      |                         ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  658 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  650 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:584:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/array:600:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm:1856:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:51:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   51 |   for (; __first != __last; ++__first)
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:92:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   92 |     while (static_cast<size_t>(__last - __first) >= __vec_size) {
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:75:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   75 |     while (static_cast<size_t>(__last - __first) >= __unroll_count * __vec_size) [[__unlikely__]] {
+      |     ^
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  650 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:33:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   33 |         VINA_FOR_IN(i, t.children) {
+      |         ^
+../../../src/lib/model.cpp:584:2: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+  584 |         VINA_FOR_IN(i, ligands)
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:584:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/array:600:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm:1856:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:51:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   51 |   for (; __first != __last; ++__first)
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:92:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   92 |     while (static_cast<size_t>(__last - __first) >= __vec_size) {
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/find.h:75:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   75 |     while (static_cast<size_t>(__last - __first) >= __unroll_count * __vec_size) [[__unlikely__]] {
+      |     ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:225:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  225 |         VINA_FOR_IN(i, t.children)
+      |         ^
+../../../src/lib/tree.h:225:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+In file included from ../../../src/lib/tree.h:26:
+../../../src/lib/conf.h:286:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  286 |                 VINA_FOR_IN(i, ligands)
+      |                 ^
+../../../src/lib/conf.h:288:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  288 |                 VINA_FOR_IN(i, flex)
+      |                 ^
+../../../src/lib/model.cpp:612:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  612 |         VINA_FOR_IN(i, ligands)
+      |         ^
+../../../src/lib/model.cpp:621:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  621 |         VINA_RANGE(i, lig.begin, lig.end)
+      |         ^
+../../../src/lib/model.cpp:631:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  631 |         VINA_RANGE(i, lig.begin, lig.end) {
+      |         ^
+../../../src/lib/model.cpp:642:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  642 |         VINA_FOR(i, num_movable_atoms()) {
+      |         ^
+../../../src/lib/model.cpp:675:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  675 |         VINA_FOR(i, num_movable_atoms()) {
+      |         ^
+../../../src/lib/model.cpp:711:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  711 |         VINA_FOR_IN(i, c) {
+      |         ^
+../../../src/lib/model.cpp:1050:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1050 |                 VINA_FOR_IN(j, a.bonds) {
+      |                 ^
+../../../src/lib/model.cpp:1050:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:724:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  724 |         VINA_FOR_IN(i, c) {
+      |         ^
+../../../src/lib/model.cpp:739:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  739 |         VINA_FOR_IN(i, ligands)
+      |         ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:236:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  236 |                 VINA_FOR_IN(i, (*this))
+      |                 ^
+../../../src/lib/tree.h:236:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:759:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  759 |         VINA_RANGE(i, lig.begin, lig.end) {
+      |         ^
+../../../src/lib/model.cpp:777:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |         VINA_FOR_IN(i, pairs) {
+      |         ^
+../../../src/lib/model.cpp:777:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:777:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:857:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  857 |             for (int m = 0; m < cnt; ++m) {
+      |             ^
+../../../src/lib/model.cpp:852:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  852 |             for (sz k = 0; k < n; ++k) {
+      |             ^
+../../../src/lib/model.cpp:846:17: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+  846 |                 for (sz k = 0; k < n; ++k) {
+      |                 ^
+../../../src/lib/model.cpp:835:13: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+  835 |             for (sz k = 0; k < n; ++k) {
+      |             ^
+../../../src/lib/model.cpp:835:13: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:871:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  871 |         VINA_FOR_IN(i, pairs) {
+      |         ^
+../../../src/lib/model.cpp:892:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  892 |         VINA_FOR_IN(j, ligands[i].pairs) {
+      |         ^
+../../../src/lib/model.cpp:897:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  897 |     VINA_FOR_IN(i, inter_pairs) {
+      |     ^
+../../../src/lib/model.cpp:900:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  900 |     VINA_FOR_IN(i, other_pairs) {
+      |     ^
+../../../src/lib/model.cpp:903:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  903 |     VINA_FOR_IN(i, glue_pairs) {
+      |     ^
+../../../src/lib/model.cpp:921:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  921 |         VINA_FOR_IN(i, ligands) 
+      |         ^
+../../../src/lib/model.cpp:931:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  931 |         VINA_FOR_IN(i, ligands)
+      |         ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:247:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  247 |                 VINA_FOR_IN(i, (*this))
+      |                 ^
+../../../src/lib/tree.h:247:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:955:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  955 |         VINA_FOR_IN(i, ligands)
+      |         ^
+../../../src/lib/model.cpp:962:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  962 |         VINA_FOR_IN(i, other_pairs) {
+      |         ^
+../../../src/lib/model.cpp:962:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:962:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:984:4: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  984 |                         VINA_FOR(j, n) {
+      |                         ^
+../../../src/lib/model.cpp:1009:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1009 |         VINA_FOR(i, m_num_movable_atoms) {
+      |         ^
+../../../src/lib/model.cpp:1031:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1031 |                 VINA_RANGE(i, lig.begin, lig.end) {
+      |                 ^
+../../../src/lib/model.cpp:1067:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1067 |                 VINA_FOR_IN(j, pairs) {
+      |                 ^
+../../../src/lib/model.cpp:584:2: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+  584 |         VINA_FOR_IN(i, ligands)
+      |         ^
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  650 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  658 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  650 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  658 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  650 |         VINA_FOR_IN(i, ligands) {
+      |         ^
+../../../src/lib/model.cpp:1127:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1127 |     VINA_FOR_IN(i, other_pairs) {
+      |     ^
+../../../src/lib/model.cpp:1138:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1138 |     VINA_FOR_IN(i, glue_pairs) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+../../../src/lib/model.cpp:1150:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1150 |         VINA_FOR_IN(i, atoms) {
+      |         ^
+../../../src/lib/model.cpp:1164:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1164 |         VINA_FOR_IN(i, atoms) {
+      |         ^
+../../../src/lib/model.cpp:1173:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1173 |                 VINA_FOR_IN(i, coords)
+      |                 ^
+../../../src/lib/model.cpp:1179:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1179 |                 VINA_FOR_IN(i, atoms) {
+      |                 ^
+../../../src/lib/model.cpp:1188:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1188 |                 VINA_FOR_IN(i, grid_atoms) {
+      |                 ^
+../../../src/lib/model.cpp:1213:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1213 |         VINA_FOR_IN(i, pairs) {
+      |         ^
+../../../src/lib/model.cpp:1213:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1213:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:934:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  934 |   for (pointer __pos = __tx.__pos_; __pos != __new_end; __tx.__pos_ = ++__pos) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+In file included from ../../../src/lib/tree.h:26:
+../../../src/lib/conf.h:280:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  280 |                 VINA_FOR_IN(i, ligands)
+      |                 ^
+../../../src/lib/conf.h:282:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  282 |                 VINA_FOR_IN(i, flex)
+      |                 ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:950:3: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+  950 |   for (pointer __pos = __tx.__pos_; __pos != __new_end; __tx.__pos_ = ++__pos) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:257:3: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+  257 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+../../../src/lib/model.cpp:53:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   53 |                 VINA_FOR_IN(i, t.children) {
+      |                 ^
+../../../src/lib/model.cpp:33:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   33 |         VINA_FOR_IN(i, t.children) {
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:292:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  292 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_, (void)++__first) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:292:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  292 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_, (void)++__first) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:255:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  255 |         VINA_FOR_IN(i, t.children)
+      |         ^
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+  137 |                 VINA_FOR_IN(i, lig.pairs)
+      |                 ^
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:139:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  139 |                 VINA_FOR_IN(i, lig.cont)
+      |                 ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:48:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   48 |     while (__first != __last_iter) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:48:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   48 |     while (__first != __last_iter) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:292:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  292 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_, (void)++__first) {
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:313:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  313 |   while (__new_last != __end_)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:313:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  313 |   while (__new_last != __end_)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:255:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  255 |         VINA_FOR_IN(i, t.children)
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:292:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  292 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_, (void)++__first) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:777:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  777 |     while (__new_last != __soon_to_be_end)
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:48:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   48 |     while (__first != __last_iter) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:48:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   48 |     while (__first != __last_iter) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:292:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  292 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_, (void)++__first) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:19:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric:204:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:197:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/string:2302:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 2302 |     if (__is_long())
+      |         ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:48:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   48 |     while (__first != __last_iter) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:1187:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+ 1187 |     for (pointer __pos = __tx.__pos_; __i < __from_e; ++__i, (void)++__pos, __tx.__pos_ = __pos) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/move_backward.h:48:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   48 |     while (__first != __last_iter) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:12:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/copy.h:50:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   50 |     while (__first != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:49:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer:292:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  292 |   for (; __tx.__pos_ != __tx.__end_; ++__tx.__pos_, (void)++__first) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:554:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  554 |     while (__iter != __last) {
+      |     ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:25:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/destroy.h:49:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   49 |   for (; __first != __last; ++__first)
+      |   ^
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  250 |       if (__vec_.__begin_ != nullptr) {
+      |                           ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:250:27: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random:1690:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/discrete_distribution.h:16:
+In file included from /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__vector/vector.h:43:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/uninitialized_algorithms.h:471:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  471 |   while (__first1 != __last1) {
+      |   ^
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.h:29:
+../../../src/lib/tree.h:225:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  225 |         VINA_FOR_IN(i, t.children)
+      |         ^
+../../../src/lib/tree.h:68:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   68 |                 VINA_RANGE(i, begin, end)
+      |                 ^
+../../../src/lib/tree.h:150:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+  150 |         VINA_FOR_IN(i, b)
+      |         ^
+../../../src/lib/tree.h:68:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+   68 |                 VINA_RANGE(i, begin, end)
+      |                 ^
+../../../src/lib/tree.h:68:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/tree.h:75:3: remark: vectorized loop (vectorization width: 2, interleaved count: 2) [-Rpass=loop-vectorize]
+   75 |                 VINA_RANGE(i, begin, end) {
+      |                 ^
+../../../src/lib/tree.h:75:3: remark: vectorized loop (vectorization width: 2, interleaved count: 2) [-Rpass=loop-vectorize]
+../../../src/lib/tree.h:75:3: remark: vectorized loop (vectorization width: 2, interleaved count: 2) [-Rpass=loop-vectorize]
+/usr/bin/clang++ -pthread -ansi -Wno-long-long -O3 -g -DNDEBUG -std=c++14 -fvisibility=hidden -Rpass=loop-vectorize -Rpass-missed=loop-vectorize -DVERSION=\"abfe837-mod\" -I /opt/homebrew/include -L/opt/homebrew/lib -L. -o vina main.o ad4cache.o cache.o non_cache.o conf_independent.o coords.o grid.o szv_grid.o model.o monte_carlo.o mutate.o parallel_mc.o parse_pdbqt.o quasi_newton.o quaternion.o random.o utils.o vina.o /opt/homebrew/lib/libboost_thread.a /opt/homebrew/lib/libboost_serialization.a /opt/homebrew/lib/libboost_filesystem.a /opt/homebrew/lib/libboost_program_options.a

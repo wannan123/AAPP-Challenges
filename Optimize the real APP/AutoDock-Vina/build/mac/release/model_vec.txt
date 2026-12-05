@@ -1,0 +1,202 @@
+/usr/bin/clang++ -pthread -ansi -Wno-long-long -O3 -g -DNDEBUG -std=c++14 -fvisibility=hidden -Rpass=loop-vectorize -Rpass-missed=loop-vectorize -DVERSION=\"abfe837-mod\" -I /opt/homebrew/include  -o model.o -c ../../../src/lib/model.cpp 
+../../../src/lib/model.cpp:53:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:33:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:163:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:167:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:163:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:167:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:163:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:163:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:167:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:167:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:25:
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:150:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:488:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:495:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:295:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:336:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:372:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:357:4: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:315:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:392:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:401:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:392:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:459:4: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:33:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:584:2: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.cpp:25:
+../../../src/lib/model.cpp:612:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:621:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:631:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:642:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:675:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:711:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1050:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1050:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:724:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:739:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:25:
+../../../src/lib/model.cpp:759:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:777:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:777:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:777:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:857:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:852:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:846:17: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+../../../src/lib/model.cpp:835:13: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:835:13: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:871:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:892:9: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:897:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:900:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:903:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:921:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:931:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:25:
+../../../src/lib/model.cpp:955:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:962:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:962:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:962:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:984:4: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1009:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1031:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1067:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:584:2: remark: vectorized loop (vectorization width: 2, interleaved count: 4) [-Rpass=loop-vectorize]
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:658:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:650:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1127:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1138:5: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:1150:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1164:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1173:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1179:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1188:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1213:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1213:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:1213:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+../../../src/lib/model.cpp:53:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:33:2: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:25:
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that vectorization is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:137:3: remark: the cost-model indicates that interleaving is not beneficial [-Rpass-missed=loop-vectorize]
+../../../src/lib/model.cpp:139:3: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:25:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:23:
+In file included from ../../../src/lib/model.cpp:25:
